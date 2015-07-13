@@ -9,15 +9,18 @@ Validation enhancements for Symfony applications
 ## Features
 
 * Namespace alias configuration
-* ServiceCallback constraint
+* Constraints
+  * AtLeastOneOf
+  * ServiceCallback
 
 ## Requirements
 
-* PHP `5.3.3` or greater
-* [Symfony Config component](http://symfony.com/doc/current/components/config/index.html) `2.3.0` or greater
-* [Symfony DependencyInjection component](http://symfony.com/doc/current/components/dependency_injection/index.html) `2.3.0` or greater
-* [Symfony HttpKernel component](http://symfony.com/doc/current/components/http_kernel/introduction.html) `2.3.0` or greater
-* [Symfony Validator component](https://github.com/symfony/Validator) `2.3.0` or greater
+* PHP `5.3.9` or greater
+* [Doctrine Annotations](http://doctrine-common.readthedocs.org/en/latest/reference/annotations.html) `1.0` or greater
+* [Symfony Config component](http://symfony.com/doc/current/components/config/index.html) `2.7.0` or greater
+* [Symfony DependencyInjection component](http://symfony.com/doc/current/components/dependency_injection/index.html) `2.7.0` or greater
+* [Symfony HttpKernel component](http://symfony.com/doc/current/components/http_kernel/index.html) `2.7.0` or greater
+* [Symfony Validator component](https://github.com/symfony/Validator) `2.7.0` or greater
 
 ## Installation
 
@@ -25,8 +28,16 @@ Validation enhancements for Symfony applications
 
 First, add the dependency to `phpmentors/validator-bundle` into your `composer.json` file as the following:
 
+Stable version:
+
 ```
-composer require phpmentors/validator-bundle "1.0.*"
+composer require phpmentors/validator-bundle "1.1.*"
+```
+
+Development version:
+
+```
+composer require phpmentors/validator-bundle "~1.2@dev"
 ```
 
 Second, add `PHPMentorsValidatorBundle` into your bundles to register in `AppKernel::registerBundles()` as the following:
@@ -65,7 +76,7 @@ phpmentors_validator:
 
 ### ServiceCallback constraint
 
-ServiceCallback constraint and ServiceCallbackValidator enables to validate a value using a method of a service registered in Symfony's service container.
+The `ServiceCallback` constraint and `ServiceCallbackValidator` enable to validate a value using a method of a service registered in Symfony's service container.
 
 ```php
 /**

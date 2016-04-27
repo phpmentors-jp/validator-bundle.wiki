@@ -11,6 +11,7 @@ Validation enhancements for Symfony applications
 * Namespace alias configuration
 * Constraints
   * AtLeastOneOf
+  * Range
   * ServiceCallback
 
 ## Requirements
@@ -31,13 +32,13 @@ First, add the dependency to `phpmentors/validator-bundle` into your `composer.j
 **Stable version**:
 
 ```
-composer require phpmentors/validator-bundle "1.1.*"
+composer require phpmentors/validator-bundle "1.2.*"
 ```
 
 **Development version**:
 
 ```
-composer require phpmentors/validator-bundle "~1.2@dev"
+composer require phpmentors/validator-bundle "~1.3@dev"
 ```
 
 Second, add `PHPMentorsValidatorBundle` into your bundles to register in `AppKernel::registerBundles()` as the following:
@@ -132,7 +133,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2014 GOTO Hidenori, 2015 KUBO Atsuhiro, All rights reserved.
+Copyright (c) 2014-2016 GOTO Hidenori, KUBO Atsuhiro, and [contributors](https://github.com/phpmentors-jp/validator-bundle/wiki/Contributors), All rights reserved.
 
 ## License
 

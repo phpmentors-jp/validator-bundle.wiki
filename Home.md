@@ -18,10 +18,10 @@ Validation enhancements for Symfony applications
 
 * PHP `5.3.9` or greater
 * [Doctrine Annotations](http://doctrine-common.readthedocs.org/en/latest/reference/annotations.html) `1.0` or greater
-* [Symfony Config component](http://symfony.com/doc/current/components/config/index.html) `2.7.0` or greater
-* [Symfony DependencyInjection component](http://symfony.com/doc/current/components/dependency_injection/index.html) `2.7.0` or greater
-* [Symfony HttpKernel component](http://symfony.com/doc/current/components/http_kernel/index.html) `2.7.0` or greater
-* [Symfony Validator component](https://github.com/symfony/Validator) `2.7.0` or greater
+* [Symfony Config component](http://symfony.com/doc/current/components/config/index.html) `2.8.0` or greater
+* [Symfony DependencyInjection component](http://symfony.com/doc/current/components/dependency_injection/index.html) `2.8.0` or greater
+* [Symfony HttpKernel component](http://symfony.com/doc/current/components/http_kernel/index.html) `2.8.0` or greater
+* [Symfony Validator component](https://github.com/symfony/Validator) `2.8.0` or greater
 
 ## Installation
 
@@ -32,13 +32,13 @@ First, add the dependency to `phpmentors/validator-bundle` into your `composer.j
 **Stable version**:
 
 ```
-composer require phpmentors/validator-bundle "1.2.*"
+composer require phpmentors/validator-bundle "1.3.*"
 ```
 
 **Development version**:
 
 ```
-composer require phpmentors/validator-bundle "~1.3@dev"
+composer require phpmentors/validator-bundle "~1.4@dev"
 ```
 
 Second, add `PHPMentorsValidatorBundle` into your bundles to register in `AppKernel::registerBundles()` as the following:
@@ -133,7 +133,7 @@ If you find a bug or have a question, or want to request a feature, create an is
 
 ## Copyright
 
-Copyright (c) 2014-2016 GOTO Hidenori, KUBO Atsuhiro, and [contributors](https://github.com/phpmentors-jp/validator-bundle/wiki/Contributors), All rights reserved.
+Copyright (c) 2014-2016, 2018 GOTO Hidenori, KUBO Atsuhiro, and [contributors](https://github.com/phpmentors-jp/validator-bundle/wiki/Contributors), All rights reserved.
 
 ## License
 
